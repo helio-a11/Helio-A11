@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+httpx
+pydantic
+sqlalchemy
+databases
+aiosqlite
+python-multipart
+websockets
+numpy
+pandas
+python-dateutil
+apscheduler
